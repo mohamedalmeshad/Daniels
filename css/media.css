@@ -1,0 +1,32 @@
+@media (min-width: 768px) { 
+    .navbar .nav-item .nav-link{
+        color: inherit;
+    }
+    .navbar .nav-item{
+        margin: 25px 15px 0;
+    }
+    .navbar .navbar-nav{
+        background-color: transparent;
+    }
+    header h1{
+        font-size: 44px;
+        font-weight: 200;
+        line-height: 53px;
+    }
+ }
+
+@media (min-width: 992px) { 
+    .navbar .nav-item{
+        margin: 25px 22px 0;
+    }
+    .navbar .nav-item .nav-link{
+        font-size: 16px;
+    }
+ }
+
+@media (min-width: 1200px) { 
+    header h1{
+        font-size: 60px;
+        line-height: 72px;
+    }
+ }
